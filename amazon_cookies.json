@@ -1,0 +1,50 @@
+[
+  {
+    "name": "session-id",
+    "value": "145-8285270-5971035",
+    "domain": "",
+    "path": "/"
+  },
+  {
+    "name": "session-id-time",
+    "value": "2082787201l",
+    "domain": "",
+    "path": "/"
+  },
+  {
+    "name": "i18n-prefs",
+    "value": "USD",
+    "domain": "",
+    "path": "/"
+  },
+  {
+    "name": "lc-main",
+    "value": "en_US",
+    "domain": "",
+    "path": "/"
+  },
+  {
+    "name": "ubid-main",
+    "value": "133-8095483-4079666",
+    "domain": "",
+    "path": "/"
+  },
+  {
+    "name": "session-token",
+    "value": "J4g0JmsNPuolITCAi36gtnY3Bt5CPPpAJNnbOeAC8Y1ZkxjPmEPrm7fbFOqiGZwl8i0Pj3sTFPuXAAGYXhwT+OETTmE6NEgPX4HZghJKAImv1Bi9txbb1oZTNrPs6LnSUEh1the5yWAS5E9buJRzLoi3JzusYY2YEmhobgrlhLQhqThRy2FvhqzOb94/oVgOi1L1J1DIQwsq9iWC0IHTBnQR9s7d/eAU",
+    "domain": "",
+    "path": "/"
+  },
+  {
+    "name": "rx",
+    "value": "AQCBYuWajBRkc3ge/CvZ/IvYpag=@Aejz4Wk=",
+    "domain": "",
+    "path": "/"
+  },
+  {
+    "name": "rx",
+    "value": "AQDNZeWajBRkc3ge/CvR1bJepag=@AaT04Wk=",
+    "domain": ".www.amazon.com",
+    "path": "/"
+  }
+]
